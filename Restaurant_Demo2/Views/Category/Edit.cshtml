@@ -1,0 +1,19 @@
+﻿@model Restaurant_Demo2.Models.Category
+
+<h2>Edit Category</h2>
+
+<form asp-action="Edit" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="CategoryName" />
+       </div>
+    <div>
+        
+        <input asp-for="CategoryId" type="hidden"/>
+       </div>
+       <div>
+        <button type="submit">Save</button>
+    </div>
+
+</form>
+

@@ -1,0 +1,25 @@
+﻿@model List<Restaurant_Demo2.Models.MenuItem>
+
+<h2>MenuItems</h2>
+<a href="/MenuItem/Add">Add New MenuItems</a>
+<table class="table" border="1">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category Id</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var i in Model)
+        {
+            <tr>
+                <td>@i.MenuItemId</td>
+                <td>@i.MenuItemName</td>
+                <td>@i.Price</td>
+                <td>@i.CategoryId</td>
+            </tr>
+        }
+    </tbody>
+</table>

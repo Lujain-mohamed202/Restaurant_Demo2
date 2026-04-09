@@ -1,0 +1,27 @@
+﻿@model List<Restaurant_Demo2.Models.Category>
+
+    <h2>Category</h2>
+    <a href="/Category/Add">Add New Category</a>
+    <table class="table" border="1">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach(var i in Model)
+        {
+            <tr>
+                <td>@i.CategoryId</td>
+                <td>@i.CategoryName</td>
+                <td>
+                    <a href="/Category/Edit/@i.CategoryId">Edit</a>
+                </td>
+                <td>
+                    <a href="/Category/Delete/@i.CategoryId">Delete</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>

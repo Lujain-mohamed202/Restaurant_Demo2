@@ -1,0 +1,26 @@
+﻿@model List<Restaurant_Demo2.Models.Order>
+
+<h2>Orders</h2>
+<a href="/Order/Add">Add New Order</a>
+<table class="table" border="1">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Quantity</th>
+            <th>OrderDate</th>
+            <th>MenuItem Id</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var i in Model)
+        {
+            <tr>
+                <td>@i.OrderDate</td>
+                <td>@i.Quantity</td>
+                <td>@i.OrderDate</td>
+                <td>@i.MenuItemId</td>
+            </tr>
+        }
+    </tbody>
+</table>
+

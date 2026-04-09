@@ -1,0 +1,26 @@
+﻿@model Restaurant_Demo2.View_Models.MenuItemVM
+
+<h2>Add New MenuItem</h2>
+
+<form asp-action="Add" method="post">
+        <div>
+        <label>Name</label>
+        <input asp-for="MenuItemName" />
+        </div>
+
+        <div>
+        <label>Price</label>
+        <input asp-for="Price" />
+        </div>
+
+        <div>
+        <select asp-for="CategoryId" asp-items="@(new SelectList(Model.Categories, "CategoryId", "CategoryName"))">
+        <option value="">Select Category</option>
+        </select>
+        </div>
+
+        <div>
+        <button type= "submit" >Save</button>
+        </div>
+
+</form>
